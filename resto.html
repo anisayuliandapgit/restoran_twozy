@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restoran Twozy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container">
+      <h1 class="logo">Restoran Twozy</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#pesanan">Daftar Pesanan</a></li>
+          <li><a href="#about">Tentang Kami</a></li>
+          <li><a href="#akun">Akun</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Selamat Datang di Restoran Twozy</h2>
+    <p>Makanan lezat, cepat, dan terjangkau.</p>
+  </section>
+
+  <!-- Features -->
+  <section class="features">
+    <h2>Mengapa Memilih Kami?</h2>
+    <div class="feature-list">
+      <div class="feature-item">🥗 Bahan Segar</div>
+      <div class="feature-item">👨‍🍳 Rasa Autentik</div>
+      <div class="feature-item">⚡ Layanan Cepat</div>
+      <div class="feature-item">💰 Harga Terjangkau</div>
+    </div>
+  </section>
+
+  <main>
+    <h1 id="menu">Menu Restoran Twozy</h1>
+
+    <!-- Bagian Makanan -->
+    <section class="menu-section">
+      <h2>Makanan</h2>
+      <div class="menu-container">
+        <div class="menu-item" data-name="Nasi Goreng" data-price="25000" data-desc="Nasi goreng spesial dengan telur, ayam, dan bumbu rahasia.">
+          <img src="img/NasiGoreng.png" alt="Nasi Goreng">
+          <h3>Nasi Goreng</h3>
+          <p>Rp25.000</p>
+          <div class="qty-control">
+            <button class="minus-btn" data-menu="Nasi Goreng" data-harga="25000">-</button>
+            <span id="qty-Nasi Goreng">0</span>
+            <button class="plus-btn" data-menu="Nasi Goreng" data-harga="25000">+</button>
+          </div>
+        </div>
+        <div class="menu-item" data-name="Mie Ayam" data-price="20000" data-desc="Mie ayam khas dengan topping ayam manis gurih.">
+          <img src="img/MieAyam.png" alt="Mie Ayam">
+          <h3>Mie Ayam</h3>
+          <p>Rp20.000</p>
+          <div class="qty-control">
+            <button class="minus-btn" data-menu="Mie Ayam" data-harga="20000">-</button>
+            <span id="qty-Mie Ayam">0</span>
+            <button class="plus-btn" data-menu="Mie Ayam" data-harga="20000">+</button>
+          </div>
+        </div>
+        <div class="menu-item" data-name="Sate Ayam" data-price="30000" data-desc="Sate ayam dengan bumbu kacang kental dan lontong.">
+          <img src="img/SateAyam.png" alt="Sate Ayam">
+          <h3>Sate Ayam</h3>
+          <p>Rp30.000</p>
+          <div class="qty-control">
+            <button class="minus-btn" data-menu="Sate Ayam" data-harga="30000">-</button>
+            <span id="qty-Sate Ayam">0</span>
+            <button class="plus-btn" data-menu="Sate Ayam" data-harga="30000">+</button>
+          </div>
+        </div>
+        <div class="menu-item" data-name="Bakso" data-price="18000" data-desc="Bakso sapi kenyal dengan kuah gurih dan mie kuning.">
+          <img src="img/Bakso.png" alt="Bakso">
+          <h3>Bakso</h3>
+          <p>Rp18.000</p>
+          <div class="qty-control">
+            <button class="minus-btn" data-menu="Bakso" data-harga="18000">-</button>
+            <span id="qty-Bakso">0</span>
+            <button class="plus-btn" data-menu="Bakso" data-harga="18000">+</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian Minuman -->
+    <section class="menu-section">
+      <h2>Minuman</h2>
+      <div class="menu-container">
+        <div class="menu-item" data-name="Es Teh Manis" data-price="8000" data-desc="Segelas es teh manis dingin yang menyegarkan.">
+          <img src="img/EsTeh.png" alt="Es Teh Manis">
+          <h3>Es Teh Manis</h3>
+          <p>Rp8.000</p>
+          <div class="qty-control">
+            <button class="minus-btn" data-menu="Es Teh Manis" data-harga="8000">-</button>
+            <span id="qty-Es Teh Manis">0</span>
+            <button class="plus-btn" data-menu="Es Teh Manis" data-harga="8000">+</button>
+          </div>
+        </div>
+        <div class="menu-item" data-name="Es Campur" data-price="15000" data-desc="Es campur dengan buah segar, cincau, dan sirup manis.">
+          <img src="img/EsCampur.png" alt="Es Campur">
+          <h3>Es Campur</h3>
+          <p>Rp15.000</p>
+          <div class="qty-control">
+            <button class="minus-btn" data-menu="Es Campur" data-harga="15000">-</button>
+            <span id="qty-Es Campur">0</span>
+            <button class="plus-btn" data-menu="Es Campur" data-harga="15000">+</button>
+          </div>
+        </div>
+        <div class="menu-item" data-name="Air Mineral" data-price="5000" data-desc="Air mineral botol 600ml, segar dan sehat.">
+          <img src="img/Mineral.png" alt="Air Mineral">
+          <h3>Air Mineral</h3>
+          <p>Rp5.000</p>
+          <div class="qty-control">
+            <button class="minus-btn" data-menu="Air Mineral" data-harga="5000">-</button>
+            <span id="qty-Air Mineral">0</span>
+            <button class="plus-btn" data-menu="Air Mineral" data-harga="5000">+</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Daftar Pesanan -->
+    <section class="order-section" id="pesanan">
+      <h2>Daftar Pesanan</h2>
+      <div id="daftar-pesanan">
+        <p>Belum ada pesanan</p>
+      </div>
+    </section>
+
+
+  <!-- Modal untuk deskripsi -->
+
+  <div id="menuModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <h2 id="modal-title"></h2>
+      <p id="modal-desc"></p>
+      <p><strong id="modal-price"></strong></p>
+
+      <!-- Tambahan kontrol jumlah di modal -->
+      <div class="qty-control" id="modal-qty-control">
+        <button id="modal-minus">-</button>
+        <span id="modal-qty">1</span>
+        <button id="modal-plus">+</button>
+      </div>
+
+      <!-- Tombol pesan -->
+      <button id="modal-pesan" class="btn-pesan">Pesan</button>
+    </div>
+  </div>
+
+
+  <!-- Footer -->
+  <footer id="about">
+    <p>&copy; 2025 Restoran Twozy | Tentang Kami | Kontak</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

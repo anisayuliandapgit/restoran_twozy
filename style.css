@@ -1,0 +1,311 @@
+/* ===== Reset & Body ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+  }
+  
+  /* ===== Navbar ===== */
+  .navbar {
+    background: #333;
+    color: #fff;
+    padding: 12px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  
+  .navbar .container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .logo {
+    font-size: 20px;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+  
+  .nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+  }
+  
+  .nav-links a:hover {
+    text-decoration: underline;
+    color: #4ECDC4;
+  }
+  
+  /* ===== Hero ===== */
+  .hero {
+    text-align: center;
+    padding: 30px 15px;
+    background: url('https://via.placeholder.com/1200x300') no-repeat center/cover;
+    color: white;
+  }
+  
+  .hero h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+  
+  .hero p {
+    font-size: 16px;
+  }
+  
+  /* ===== Features ===== */
+  .features {
+    padding: 20px 10px;
+    text-align: center;
+    background: #fff;
+  }
+  
+  .feature-list {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  
+  .feature-item {
+    background: #f1f1f1;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.2s;
+  }
+  
+  .feature-item:hover {
+    background: #e2e2e2;
+  }
+  
+  /* ===== Menu Section ===== */
+  .menu-section {
+    margin: 20px 0;
+  }
+  
+  .menu-section h2 {
+    text-align: center;
+    margin-bottom: 10px;
+  }
+  
+  .menu-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 0 10px;
+  }
+  
+  /* Menu Card */
+  .menu-item {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    text-align: center;
+    padding: 10px;
+    cursor: pointer;
+    transition: transform 0.2s;
+  }
+  
+  .menu-item:hover {
+    transform: scale(1.03);
+  }
+  
+  /* Gambar menu sebagai background */
+  .menu-img {
+    width: 100%;
+    height: 150px;
+    border-radius: 6px;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 8px;
+  }
+  
+  .menu-item h3 {
+    margin: 5px 0;
+    font-size: 16px;
+  }
+  
+  .menu-item p {
+    margin: 3px 0;
+    font-weight: bold;
+    font-size: 14px;
+  }
+  
+  /* ===== Kontrol Jumlah ===== */
+  .qty-control {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 5px;
+  }
+  
+  .qty-control button {
+    background: #4ECDC4;
+    border: none;
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+    font-size: 16px;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  
+  .qty-control button:hover {
+    background: #38b2ac;
+  }
+  
+  .qty-control span {
+    font-size: 14px;
+    font-weight: bold;
+    min-width: 18px;
+    text-align: center;
+  }
+  
+  /* ===== Daftar Pesanan ===== */
+  .order-section {
+    padding: 20px;
+    background: #fff;
+    margin: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+  
+  .order-section ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .order-section li {
+    margin: 5px 0;
+  }
+  
+  
+  /* ===== Modal ===== */
+  .modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.6);
+  }
+  
+  .modal-content {
+    background-color: #fff;
+    margin: 10% auto;
+    padding: 20px;
+    border-radius: 8px;
+    width: 80%;
+    max-width: 400px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  }
+  
+  .close-btn {
+    float: right;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #333;
+  }
+  
+  .close-btn:hover {
+    color: red;
+  }
+
+  /* Tombol pesan di modal */
+.btn-pesan {
+    margin-top: 12px;
+    padding: 8px 20px;
+    background: #4ECDC4;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  
+  .btn-pesan:hover {
+    background: #38b2ac;
+  }
+  
+  
+  /* ===== Footer ===== */
+  footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    background: #f1f1f1;
+    font-size: 14px;
+  }
+  
+  /* ===== Responsif ===== */
+  @media (max-width: 1024px) {
+    .menu-container {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .menu-container {
+      grid-template-columns: 1fr;
+    }
+  
+    .hero {
+      padding: 20px 10px;
+    }
+  
+    .hero h2 {
+      font-size: 20px;
+    }
+  }
+ 
+  .total-pesanan {
+    margin-top: 15px;
+    text-align: right;
+  }
+  
+  .total-pesanan p {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  .total-pesanan button {
+    padding: 8px 16px;
+    background: #4ECDC4;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  
+  .total-pesanan button:hover {
+    background: #38b2ac;
+  }
+  
